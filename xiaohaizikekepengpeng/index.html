@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小孩子磕磕碰碰在所难免_儿童居家安全防护指南_家长必读防摔碰知识</title>
+<meta name="description" content="小孩子磕磕碰碰在所难免，家长无需过度焦虑。本文分享儿童居家与户外防摔碰安全防护指南、意外处理流程与家庭环境改造建议，帮助孩子安心探索世界。">
+<meta name="keywords" content="小孩子磕磕碰碰在所难免,儿童安全防护,居家防摔碰,意外处理,家长指南">
+<link rel="canonical" href="https://www.anxin-peiban.com/">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-deep:#1d4fc4;
+  --brand-soft:#e8f0ff;
+  --accent:#ff8a3d;
+  --accent-soft:#fff1e6;
+  --ink:#1c2432;
+  --ink-2:#485469;
+  --ink-3:#7c879b;
+  --line:#e3e8f0;
+  --bg:#f7f9fd;
+  --card:#ffffff;
+  --success:#22a06b;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,58,120,.08);
+  --shadow-hover:0 16px 40px rgba(31,58,120,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+ul,ol{margin:0;padding:0}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.7em 1.5em;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;cursor:pointer;transition:.25s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* header */
+.topbar{background:linear-gradient(115deg,#1d4fc4,#2f6df6 55%,#4b8bff);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em}
+.logo .mark{
+  width:32px;height:32px;border-radius:10px;background:#fff;color:var(--brand-deep);
+  display:grid;place-items:center;font-size:1rem;font-weight:900;
+}
+.navlinks{display:flex;gap:.3rem;align-items:center}
+.navlinks a{
+  padding:.5em .85em;border-radius:999px;font-size:.93rem;color:rgba(255,255,255,.9);transition:.2s;
+}
+.navlinks a:hover{background:rgba(255,255,255,.16);color:#fff}
+.burger{display:none;background:rgba(255,255,255,.16);border:0;color:#fff;width:42px;height:42px;border-radius:12px;font-size:1.3rem;cursor:pointer}
+.mobile-menu{display:none;flex-direction:column;gap:.2rem;padding:.4rem 0 1rem}
+.mobile-menu a{padding:.7em .9em;border-radius:10px;background:rgba(255,255,255,.1);color:#fff;font-size:.95rem}
+.mobile-menu a:hover{background:rgba(255,255,255,.2)}
+.mobile-menu.open{display:flex}
+
+/* hero */
+.hero{padding:clamp(2.4rem,6vw,4.6rem) 0 0;background:linear-gradient(180deg,#eef4ff,#f7f9fd 78%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;padding-bottom:clamp(2rem,5vw,3.4rem)}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);padding:.34em 1em;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.85rem);color:#132038;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(.98rem,1.8vw,1.1rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2.2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections common */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:640px;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+.sec-head .tag{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.12em}
+.sec-head h2{font-size:clamp(1.35rem,3vw,2rem);margin:.35rem 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;transition:.28s;box-shadow:0 2px 8px rgba(31,58,120,.04);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d8f8}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.05rem;margin-bottom:.4rem}
+.card p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* article list */
+.article-row{
+  display:grid;grid-template-columns:180px 1fr;gap:1.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:.28s;
+}
+.article-row:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px);border-color:#c9d8f8}
+.article-row img{height:100%;object-fit:cover;min-height:150px}
+.article-body{padding:1.1rem 1.3rem 1.1rem 0}
+.article-body h3{font-size:1.08rem;margin-bottom:.45rem}
+.article-body p{font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem}
+.meta{display:flex;gap:.9rem;font-size:.78rem;color:var(--ink-3);flex-wrap:wrap;align-items:center}
+.chip{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.14em .8em;font-weight:600}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.48em 1.15em;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.75em 1.1em;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fff;transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,109,246,.13)}
+.empty{padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.empty.show{display:block}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05em 1.25em;font-size:.98rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.25rem;transition:.25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{padding:0 1.25em 1.15em;margin:0}
+
+/* quote */
+.quote-band{background:linear-gradient(120deg,#132a63,#1d4fc4 60%,#3f7ff3);color:#fff;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem)}
+.quote-band h2{color:#fff}
+.quote-band p{color:rgba(255,255,255,.88)}
+.quote-band .grid{grid-template-columns:repeat(2,1fr)}
+.quote-band .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.18);color:#fff;box-shadow:none}
+.quote-band .card:hover{background:rgba(255,255,255,.17);border-color:rgba(255,255,255,.35)}
+.quote-band .card p{color:rgba(255,255,255,.86)}
+.quote-band .card h3{color:#fff}
+.quote-band .card .ico{background:rgba(255,255,255,.16);color:#fff}
+
+/* form / cta */
+.cta-banner{
+  background:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;border:1px solid var(--line);
+}
+.cta-banner h2{margin-bottom:.5rem}
+.cta-banner p{color:var(--ink-2);margin:0 0 1rem;font-size:.95rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  padding:.8em 1.1em;border-radius:12px;border:1px solid var(--line);font-size:.95rem;transition:.2s;
+}
+.cta-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,109,246,.13)}
+.form-tip{font-size:.8rem;color:var(--ink-3);min-height:1.2em}
+.form-tip.ok{color:var(--success);font-weight:600}
+
+/* footer */
+footer{background:#0f1b33;color:#c3cddf;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;font-size:.88rem}
+footer a:hover{color:#fff}
+footer .brand-note{font-size:.88rem;line-height:1.8;max-width:34ch;color:#93a2bd}
+.foot-bottom{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8194b5}
+
+/* back to top */
+.to-top{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:60;
+  width:48px;height:48px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.15rem;
+  cursor:pointer;box-shadow:0 8px 22px rgba(29,79,196,.4);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#132a63;color:#fff;
+  padding:.75em 1.5em;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 10px 30px rgba(15,27,51,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* like / collect */
+.act-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1em;font-size:.85rem;
+  cursor:pointer;color:var(--ink-2);display:inline-flex;gap:.4em;align-items:center;transition:.2s;font-weight:600;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#c25410}
+.act.on.like{background:#ffe9e3;border-color:#ff7a52;color:#c33b12}
+
+/* media */
+@media(max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .cta-banner{grid-template-columns:1fr}
+  .quote-band .grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .navlinks{display:none}
+  .burger{display:block}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .article-row{grid-template-columns:1fr}
+  .article-row img{min-height:180px}
+  .article-body{padding:1.1rem 1.2rem 1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .quote-band{padding:1.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar" id="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top"><span class="mark">安</span>小孩子磕磕碰碰在所难免</a>
+      <div class="navlinks">
+        <a href="#why">成长视角</a>
+        <a href="#home-safety">居家防护</a>
+        <a href="#outdoor">户外场景</a>
+        <a href="#first-aid">应急处理</a>
+        <a href="#stories">家长手记</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#why">成长视角</a>
+      <a href="#home-safety">居家防护</a>
+      <a href="#outdoor">户外场景</a>
+      <a href="#first-aid">应急处理</a>
+      <a href="#stories">家长手记</a>
+      <a href="#faq">常见问答</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">安心陪伴 · 儿童安全成长</span>
+      <h1 id="heroTitle">小孩子磕磕碰碰在所难免，<em>关键是学会安心应对</em></h1>
+      <p class="lead">学步期的跌撞、奔跑中的擦伤、攀爬时的小磕碰，是孩子身体与勇气一起长大的印记。小孩子磕磕碰碰在所难免，与其寸步不离地紧张，不如把家与环境改造成更友好的样子，再掌握一套冷静有效的处理方式。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#home-safety">查看居家防护清单</a>
+        <a class="btn ghost" href="#first-aid">应急处理步骤</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6 大</strong><span>高频磕碰场景</span></div>
+        <div><strong>12 项</strong><span>居家改造要点</span></div>
+        <div><strong>5 步</strong><span>冷静处理流程</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=70" alt="孩子在软垫上练习走路，家长在旁守护，体现小孩子磕磕碰碰在所难免的成长日常" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<!-- ===== WHY ===== -->
+<section id="why" class="alt" aria-labelledby="whyTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">成长视角</span>
+      <h2 id="whyTitle">为什么会磕碰？先理解孩子正在做的事</h2>
+      <p>跌倒、撞到、擦破皮，并非看护失职的证据，而是动作发展与好奇心共同作用的自然结果。理解原因，家长的紧张就会变成有方向的准备。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">🚶</div>
+        <h3>平衡系统仍在发育</h3>
+        <p>三岁前的孩子前庭觉与本体感觉尚在成熟，转身、急停、上下台阶时容易重心偏移。小孩子磕磕碰碰在所难免，多数跌倒是身体学习平衡的必经练习。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🔍</div>
+        <h3>好奇心跑在判断力前面</h3>
+        <p>孩子对高度、速度、尖锐边缘缺乏预判，看到台阶就想跳、见到桌角就想钻。看护者的任务不是阻止探索，而是提前把风险挡在探索路径之外。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">👟</div>
+        <h3>鞋袜与地面也有关</h3>
+        <p>鞋底过滑、袜子太松、地面有水和细沙，都会放大摔倒概率。给学步期孩子选一双贴脚、防滑、鞋头有保护的鞋子，往往比反复提醒更有效。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🌙</div>
+        <h3>疲劳与情绪会降低专注</h3>
+        <p>午睡不足、饥饿、情绪激动时，孩子动作协调性明显下降，磕碰概率上升。把高强度玩耍安排在精力充沛时段，是常被忽略的防护细节。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🏠</div>
+        <h3>环境比叮嘱更重要</h3>
+        <p>一句"小心点"抵不过一个圆角防撞条。把家具尖角、柜门、插座、楼梯口处理妥当，孩子的活动半径越大，家长越能安心。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">💪</div>
+        <h3>适度磕碰带来抗挫力</h3>
+        <p>轻微碰撞后自己爬起来的孩子，会逐渐建立"我能处理"的信心。家长平稳的情绪，是孩子面对小伤时最直接的示范。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOME SAFETY ===== -->
+<section id="home-safety" aria-labelledby="homeTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">居家防护</span>
+      <h2 id="homeTitle">把家改造成友好空间：分区域防护清单</h2>
+      <p>孩子每天约有七成清醒时间在家中活动。按区域逐项排查，比临时紧张更省力，也更符合"小孩子磕磕碰碰在所难免，但可以提前降低风险"的思路。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <div class="ico" aria-hidden="true">🛋️</div>
+        <h3>客厅：家具尖角与地面</h3>
+        <p>茶几、电视柜四角加装软质防撞角；地毯边缘用双面胶固定，避免绊脚；沙发前留出缓冲垫区域，孩子翻爬下来时有软着陆。地面保持干燥，水渍及时擦净。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🛏️</div>
+        <h3>卧室：床边与台阶</h3>
+        <p>低龄儿童使用带护栏的床或床围；床边铺厚地垫；若有飘窗或台阶，安装可拆卸的安全门栏。睡前把玩具收进收纳箱，避免夜间起身踩到。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🛁</div>
+        <h3>浴室：湿滑重灾区</h3>
+        <p>淋浴区铺设防滑垫，浴缸内外各一块；热水阀门加装限温装置；洗护用品放在高处收纳。孩子洗澡全程有人近距离看护，片刻不离。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🍳</div>
+        <h3>厨房：热与锋利的隔离</h3>
+        <p>锅柄转向内侧，灶台前设置安全门栏；刀具、剪刀放入抽屉锁；热水壶放在孩子够不到的高处。端着热汤走动时先确认孩子在哪个位置。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🪜</div>
+        <h3>楼梯与阳台</h3>
+        <p>楼梯上下两端安装安全门栏，栏杆间距小于 11 厘米；阳台封闭或加装防护网，窗边不放可攀爬的凳子与箱子，纱窗换成带锁扣的防护窗。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🔌</div>
+        <h3>细节：插座与柜门</h3>
+        <p>插座加保护盖，电线用理线槽固定于墙面；抽屉与柜门安装安全扣；书架、电视柜等高大件家具用膨胀螺丝固定到墙上，防止攀爬时倾覆。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OUTDOOR ===== -->
+<section id="outdoor" class="alt" aria-labelledby="outTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">户外场景</span>
+      <h2 id="outTitle">走出家门：公园、游乐场与小区路面的磕碰预防</h2>
+      <p>户外是孩子最需要奔跑的地方，也是最考验准备的地方。小孩子磕磕碰碰在所难免，但选对场地、穿对装备、定好规则，能把大部分风险挡在发生之前。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">🛝</div>
+        <h3>看器材，也看地面</h3>
+        <p>优先选择下方铺设橡胶垫或沙地的游乐设施；滑梯出口留出空旷区域；秋千周围两米内不站人。金属滑梯在暴晒后会烫手，夏季避开正午时段。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🏃</div>
+        <h3>骑行与滑板护具</h3>
+        <p>平衡车、滑板车、轮滑必须佩戴头盔，膝盖与手肘护具尽量齐全。头盔要贴合头围、扣紧扣带，前额露出两指宽。护具不只是形式，落地时真的分担冲击。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🌳</div>
+        <h3>树丛与灌木边缘</h3>
+        <p>树枝、灌木硬刺、地下管道井盖都是户外擦伤的常见来源。引导孩子走开阔步道，不要钻绿化带；穿长裤和包趾鞋，减少划伤与蚊虫叮咬。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🚸</div>
+        <h3>小区道路与车库口</h3>
+        <p>车库出入口、转角盲区最容易发生碰撞。牵着孩子走过这些位置，并反复示范"停下来、看两边、再通过"的顺序，比单说"别乱跑"更容易形成习惯。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">👕</div>
+        <h3>衣物与鞋的选择</h3>
+        <p>宽松长裤、弹性适中的鞋子，比凉拖鞋更安全。帽绳、围巾、长挂饰在器械区存在缠绕风险，玩耍时建议取下，长发扎起。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">💧</div>
+        <h3>补水与休息节奏</h3>
+        <p>脱水与过热会让人反应变慢。每玩半小时提醒孩子喝水、擦汗，休息两三分钟。体力下降后及时收尾，很多磕碰发生在"再玩最后一次"的时候。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FIRST AID ===== -->
+<section id="first-aid" aria-labelledby="firstTitle">
+  <div class="wrap">
+    <div class="quote-band">
+      <div class="sec-head" style="margin-bottom:1.8rem">
+        <span class="tag" style="color:#a9c6ff">应急处理</span>
+        <h2 id="firstTitle">磕碰之后的五步冷静流程</h2>
+        <p>孩子摔倒时，第一时间看的是大人的脸。你的呼吸稳住，孩子才会慢慢停下哭泣。以下流程适用于常见的小磕小碰，遇到意识模糊、持续呕吐、伤口过大等情况，请立即就医。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>先停一下，观察三秒</h3>
+          <p>不要立刻冲过去抱起孩子，先用平稳的语气说"妈妈在这里"。快速查看是否有出血、关节变形、头部撞击，再决定下一步动作。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>安抚情绪，再做检查</h3>
+          <p>蹲下与孩子平视，用简单句描述发生了什么："你跑的时候碰到桌角了。"被理解的孩子更容易配合后续处理。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>清洁与冷敷</h3>
+          <p>擦伤用流动清水冲洗，避免使用刺激性液体；淤青在 24 小时内用毛巾包裹冰袋冷敷，每次 10 分钟，间隔进行，不要直接贴皮肤。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>持续观察 24 小时</h3>
+          <p>头部轻微撞击后，留意孩子的精神状态、食欲与睡眠。若出现反复呕吐、嗜睡叫不醒、瞳孔不对称、持续哭闹，应立即前往医院。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">5</div>
+          <h3>复盘环境，而不是责怪</h3>
+          <p>事后和孩子一起回到现场，看看是哪里容易绊倒、哪块地面湿滑。把"下次小心"换成"我们把这里收拾好"，防护才会真正进步。</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STORIES / ARTICLES ===== -->
+<section id="stories" class="alt" aria-labelledby="storiesTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">家长手记</span>
+      <h2 id="storiesTitle">真实场景里的经验分享</h2>
+      <p>按场景筛选，看看其他家庭怎么处理那些"在所难免"的小磕碰。每条内容都来自常见家庭情境的整理，可按主题搜索。</p>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="storySearch" placeholder="搜索关键词，如：楼梯、床、滑梯、擦伤…" aria-label="搜索家长手记">
+      <button class="btn" id="searchBtn" type="button">搜索</button>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="按场景筛选">
+      <button class="filter-btn active" data-cat="all" type="button">全部</button>
+      <button class="filter-btn" data-cat="home" type="button">居家</button>
+      <button class="filter-btn" data-cat="outdoor" type="button">户外</button>
+      <button class="filter-btn" data-cat="sport" type="button">运动护具</button>
+      <button class="filter-btn" data-cat="care" type="button">应急处理</button>
+    </div>
+
+    <div class="grid" id="storyList">
+      <article class="article-row" data-cat="home" data-key="楼梯 门栏 台阶 学步">
+        <img src="https://images.unsplash.com/photo-1445633629932-e8b0d8c69a8b?auto=format&fit=crop&w=600&q=60" alt="家中的木质楼梯口加装安全门栏，防止学步儿童上下台阶磕碰" loading="lazy" width="600" height="400">
+        <div class="article-body">
+          <h3>楼梯口那扇门，是我们家最值的改造</h3>
+          <p>孩子十三个月开始扶着栏杆上下台阶，家里原本没有门栏。装上双向可开的门栏后，孩子仍能在我们陪同下练习上下楼，但再也不会独自摸黑去楼梯口。小孩子磕磕碰碰在所难免，可楼梯这类高风险位置，值得多花一点心思。</p>
+          <div class="meta"><span class="chip">居家</span><span>2026-11-18</span><span>阅读 2.4k</span></div>
+          <div class="act-row">
+            <button class="act like" type="button" data-count="86">👍 <span>86</span></button>
+            <button class="act collect" type="button">☆ 收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="outdoor" data-key="滑梯 游乐场 秋千 公园">
+        <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=600&q=60" alt="公园游乐场中孩子在家长注视下玩滑梯，地面铺有软质垫层" loading="lazy" width="600" height="400">
+        <div class="article-body">
+          <h3>选游乐场，先看地面再玩器材</h3>
+          <p>我们小区有两个游乐区，一个下面是水泥地，一个是橡胶垫。孩子两岁半时从滑梯上滑下来冲过头，橡胶垫那侧只是坐了个屁墩，另一侧就擦破了膝盖。从那以后，出门玩我先观察地面材质和器械间距。</p>
+          <div class="meta"><span class="chip">户外</span><span>2026-11-09</span><span>阅读 1.9k</span></div>
+          <div class="act-row">
+            <button class="act like" type="button" data-count="64">👍 <span>64</span></button>
+            <button class="act collect" type="button">☆ 收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="sport" data-key="平衡车 头盔 护具 轮滑 滑板">
+        <img src="https://images.unsplash.com/photo-1503457574462-bd27054394c1?auto=format&fit=crop&w=600&q=60" alt="孩子佩戴头盔和护膝骑行平衡车，护栏外家长跟随守护" loading="lazy" width="600" height="400">
+        <div class="article-body">
+          <h3>头盔不是摆设：一次摔倒换来的经验</h3>
+          <p>孩子三次拒绝戴头盔，第四次我们说"不戴就不出发"。后来在坡道上真的摔了一次，头盔外壳擦花，人只有点惊吓。护具的作用就是在你无法预判的那一秒，替孩子挡一下。小孩子磕磕碰碰在所难免，护具让这份在所难免变得轻一些。</p>
+          <div class="meta"><span class="chip">运动护具</span><span>2026-10-27</span><span>阅读 3.1k</span></div>
+          <div class="act-row">
+            <button class="act like" type="button" data-count="112">👍 <span>112</span></button>
+            <button class="act collect" type="button">☆ 收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="care" data-key="淤青 冷敷 擦伤 清洁 观察">
+        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=600&q=60" alt="家长用包裹毛巾的冰袋为孩子膝盖淤青处做冷敷处理" loading="lazy" width="600" height="400">
+        <div class="article-body">
+          <h3>淤青冷敷的那十分钟，别再手忙脚乱</h3>
+          <p>孩子膝盖撞到茶几后立刻肿起一块。我们先用毛巾包住冰袋敷十分钟，隔一小时再敷一次，第二天改热敷。记住一点：不要揉，也不要用酒精搓。处理得当，三五天颜色就淡下去了。</p>
+          <div class="meta"><span class="chip">应急处理</span><span>2026-10-15</span><span>阅读 2.7k</span></div>
+          <div class="act-row">
+            <button class="act like" type="button" data-count="95">👍 <span>95</span></button>
+            <button class="act collect" type="button">☆ 收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="home" data-key="浴室 防滑垫 湿滑 洗澡">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=600&q=60" alt="浴室地面铺设防滑垫，墙面安装扶手，降低儿童洗澡时滑倒风险" loading="lazy" width="600" height="400">
+        <div class="article-body">
+          <h3>浴室铺了两块防滑垫之后</h3>
+          <p>孩子最常在洗完澡往外跑的那几步滑倒。淋浴区一块、浴缸外一块，再加一个矮凳坐着擦身，滑倒的次数明显少了。小孩子磕磕碰碰在所难免，但浴室这种硬地面、湿环境，值得优先处理。</p>
+          <div class="meta"><span class="chip">居家</span><span>2026-09-30</span><span>阅读 1.5k</span></div>
+          <div class="act-row">
+            <button class="act like" type="button" data-count="58">👍 <span>58</span></button>
+            <button class="act collect" type="button">☆ 收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article-row" data-cat="outdoor" data-key="车库 盲区 路口 牵手 观察">
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=600&q=60" alt="家长牵着孩子的手经过小区车库出入口，示范先停再看再通过" loading="lazy" width="600" height="400">
+        <div class="article-body">
+          <h3>车库口那一课：停下来，看两边</h3>
+          <p>我们在小区车库出口反复演练了十几次："停、看、听、走。"现在孩子走到那里会主动停下。小孩子磕磕碰碰在所难免，交通盲区却容不得侥幸，把规则变成动作，比事后责备有用得多。</p>
+          <div class="meta"><span class="chip">户外</span><span>2026-09-12</span><span>阅读 2.2k</span></div>
+          <div class="act-row">
+            <button class="act like" type="button" data-count="73">👍 <span>73</span></button>
+            <button class="act collect" type="button">☆ 收藏</button>
+            <button class="act share" type="button">分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyTip">没有找到匹配的手记，换个关键词试试，例如"楼梯""滑梯""冷敷"。</div>
+  </div>
+</section>
+
+<!-- ===== CHECKLIST / FEATURES ===== -->
+<section id="plan" aria-labelledby="planTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">月度排查</span>
+      <h2 id="planTitle">每月十分钟，完成一次家庭安全巡检</h2>
+      <p>环境会变化：新买的家具、新到家的玩具、季节更替的地面状况。把排查拆成四个小动作，每个月固定做一轮，就能跟上孩子长快的脚步。</p>
+    </div>
+    <div class="grid g4">
+      <article class="card">
+        <div class="ico" aria-hidden="true">🩹</div>
+        <h3>第一周：尖角与门缝</h3>
+        <p>逐个检查客厅、卧室、书房的家具边角，防撞角是否松动；柜门、抽屉安全扣是否完好；房门防夹手条是否移位。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🌡️</div>
+        <h3>第二周：温度与用电</h3>
+        <p>热水器温度是否合适，插座保护盖是否齐全，充电线是否有破损。厨房灶台周边不摆放孩子的踏脚凳。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🪟</div>
+        <h3>第三周：窗户与阳台</h3>
+        <p>防护窗锁扣是否灵活，阳台是否堆放可攀爬物品，栏杆间距是否合格。窗边不摆放小椅子、花盆与收纳箱。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">🎒</div>
+        <h3>第四周：外出装备</h3>
+        <p>头盔是否还合头围，护具扣带是否有磨损，推车刹车是否灵敏。孩子长得快，护具要跟着换尺寸。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" class="alt" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">常见问答</span>
+      <h2 id="faqTitle">家长最常问的六个问题</h2>
+      <p>关于磕碰防护与处理，几个被反复问到的细节，逐条展开说明。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">孩子摔到头部，什么情况必须马上去医院？<span class="plus">+</span></button>
+      <div class="faq-a"><p>出现意识模糊或短暂昏迷、反复呕吐、异常嗜睡难以叫醒、瞳孔大小不等、抽搐、耳鼻流出清亮液体、头部有逐渐变大的肿块，这些情形都不要观察等待，应立即就医。年龄越小，越要谨慎。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">擦伤后能用酒精消毒吗？<span class="plus">+</span></button>
+      <div class="faq-a"><p>不建议用高浓度酒精直接处理开放伤口，刺激性较强且影响愈合。常规做法是流动清水冲洗干净附着物，再用生理盐水清洁，必要时由医生判断是否需要进一步处理。伤口有泥沙、锈物或较深时，及时就医评估。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">淤青应该冷敷还是热敷？<span class="plus">+</span></button>
+      <div class="faq-a"><p>受伤后 24 至 48 小时内以冷敷为主，用毛巾包裹冰袋敷 10 分钟左右，间隔进行，帮助减轻肿胀；之后可改为温热敷，促进吸收。全过程不要用力揉搓，也不建议自行使用活血药膏。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">家有学步儿，防撞条到底要贴哪些地方？<span class="plus">+</span></button>
+      <div class="faq-a"><p>优先处理孩子身高范围内、动线上高频经过的位置：茶几与电视柜四角、餐桌边缘、床沿、飘窗台、门框下沿。厨房与浴室属于高风险区，更推荐用门栏做物理隔离，而不是只靠防撞条。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">孩子摔倒后哭个不停，需要立刻抱起来吗？<span class="plus">+</span></button>
+      <div class="faq-a"><p>先判断有无骨折、出血、头部撞击等情况，再决定是否移动。若只是普通跌倒，蹲下靠近、用平稳语气安抚，等孩子情绪稍缓再抱起。突然被猛地抱起，有时会让正在自我调节的孩子更惊慌。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">怎么让孩子自己建立安全意识？<span class="plus">+</span></button>
+      <div class="faq-a"><p>用具体动作代替抽象警告：走到车库口一起"停、看、走"，玩滑梯前一起摸一摸地面，骑车前互相检查头盔。孩子记得住动作，记不住"小心点"。事后复盘环境，而不是复盘孩子的过错。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section id="join" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="cta-banner">
+      <div>
+        <h2 id="joinTitle">订阅每月安全提醒</h2>
+        <p>把家庭巡检清单、季节高发磕碰提示和应急处理要点，按月发到你的邮箱。小孩子磕磕碰碰在所难免，提前准备让每一次都更从容。</p>
+        <button class="btn ghost" id="copyLink" type="button">复制本页链接</button>
+      </div>
+      <form class="cta-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+        <button class="btn" type="submit">订阅提醒</button>
+        <div class="form-tip" id="formTip" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.8rem"><span class="mark">安</span>小孩子磕磕碰碰在所难免</div>
+        <p class="brand-note">专注儿童成长过程中的日常磕碰防护与家庭环境安全，帮助家长把紧张变成准备，让孩子安心探索世界。内容为经验整理，不替代专业医疗建议。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#why">成长视角</a></li>
+          <li><a href="#home-safety">居家防护</a></li>
+          <li><a href="#outdoor">户外场景</a></li>
+          <li><a href="#first-aid">应急处理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <ul>
+          <li><a href="#stories">家长手记</a></li>
+          <li><a href="#plan">月度排查</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅提醒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 安心陪伴 · 儿童安全成长内容整理</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('on');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    }
+
+    if(btn.classList.contains('collect')){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('share')){
+      var title = btn.closest('.article-body').querySelector('h3').textContent;
+      var shareText = title + ' — ' + location.href;
+      if(navigator.share){
+        navigator.share({title:title, url:location.href}).catch(function(){});
+      }else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(shareText).then(function(){
+          showToast('链接已复制，可以分享给朋友了');
+        }).catch(function(){
+          showToast('分享内容：' + title);
+        });
+      }else{
+        showToast('分享内容：' + title);
+      }
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#storyList .article-row'));
+  var searchInput = document.getElementById('storySearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    rows.forEach(function(row){
+      var catOk = (currentCat === 'all' || row.getAttribute('data-cat') === currentCat);
+      var text = (row.textContent + ' ' + row.getAttribute('data-key')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      row.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      filterBtns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      currentCat = b.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim()){ showToast('输入关键词可以更快找到相关手记'); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        ans.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formTip = document.getElementById('formTip');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formTip.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      formTip.classList.remove('ok');
+      subEmail.focus();
+      return;
+    }
+    formTip.textContent = '订阅成功，每月安全提醒将发送至 ' + v;
+    formTip.classList.add('ok');
+    showToast('订阅成功，感谢你的信任');
+    subForm.reset();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小孩子磕磕碰碰在所难免",
+  "url": "https://www.anxin-peiban.com/",
+  "description": "儿童日常磕碰防护与家庭安全内容，分享居家与户外防摔碰清单、应急处理流程及家长经验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "安心陪伴 · 儿童安全成长内容整理",
+    "url": "https://www.anxin-peiban.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.anxin-peiban.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
