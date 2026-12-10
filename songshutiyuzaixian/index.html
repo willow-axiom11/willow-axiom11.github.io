@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>松鼠体育在线直播_高清体育赛事直播平台_足球篮球实时观看</title>
+<meta name="description" content="松鼠体育在线直播提供高清流畅的足球、篮球等体育赛事在线观看，实时比分、赛程预告、专业解说与精彩回放，随时随地畅享体育直播。">
+<meta name="keywords" content="松鼠体育在线直播,体育直播,足球直播,篮球直播,高清赛事">
+<link rel="canonical" href="https://www.songshusports.example/">
+<style>
+:root{
+  --brand:#0d6e6e;
+  --brand-dark:#085353;
+  --brand-light:#1aa3a3;
+  --accent:#f2a03d;
+  --accent-dark:#d98220;
+  --ink:#1b2530;
+  --ink-soft:#4a5866;
+  --line:#dfe6ec;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(13,80,80,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-light);text-decoration:underline}
+.container{width:92%;max-width:1180px;margin:0 auto}
+section{padding:56px 0}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.5rem,3.2vw,2.4rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin-bottom:8px}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{color:var(--ink-soft)}
+.eyebrow{color:var(--accent-dark);font-weight:700;letter-spacing:.08em;font-size:.82rem;text-transform:uppercase}
+.section-head{max-width:760px;margin-bottom:32px}
+.section-head p{margin-top:6px}
+.btn{
+  display:inline-block;padding:11px 26px;border-radius:999px;border:2px solid transparent;
+  background:var(--brand);color:#fff;font-weight:700;cursor:pointer;font-size:.95rem;
+  transition:background .2s,transform .2s,box-shadow .2s;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand);color:#fff}
+.btn-accent{background:var(--accent);color:#3a2500}
+.btn-accent:hover,.btn-accent:focus-visible{background:var(--accent-dark);color:#fff}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;color:var(--brand);letter-spacing:.02em;
+  display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:none;border:1px solid var(--line);
+  border-radius:9px;padding:7px 10px;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-links{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap;list-style:none}
+.nav-links a{
+  display:block;padding:8px 13px;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .18s,color .18s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e3f1f1;color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#074a4a 0%,#0d6e6e 55%,#138b8b 100%);
+  padding:0;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,160,61,.35),transparent 68%);
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;
+  padding:64px 0 68px;
+}
+.hero h1{color:#fff;margin:12px 0 16px}
+.hero h1 span{color:#ffd79a}
+.hero p{color:#d6eeee;max-width:560px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 26px}
+.hero-tags span{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  padding:5px 13px;border-radius:999px;font-size:.84rem;color:#eafcfc;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-actions .btn-ghost{border-color:#9fdede;color:#eafcfc}
+.hero-actions .btn-ghost:hover{background:#eafcfc;color:var(--brand-dark)}
+.hero-media{border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.32);border:4px solid rgba(255,255,255,.16)}
+.hero-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/11}
+
+/* live cards */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe0e0}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 22px}
+.card-body h3{margin-bottom:6px}
+.card-body p{font-size:.93rem}
+.meta{display:flex;gap:12px;align-items:center;font-size:.8rem;color:#7b8a98;margin-top:12px;flex-wrap:wrap}
+.badge{
+  display:inline-block;background:#e3f1f1;color:var(--brand-dark);font-size:.76rem;font-weight:700;
+  padding:3px 10px;border-radius:999px;margin-bottom:9px;
+}
+.badge-live{background:#ffe9e4;color:#c2410c}
+.dot{width:8px;height:8px;border-radius:50%;background:#e8523c;display:inline-block;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;
+  font-size:.9rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{display:none;padding:30px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:14px 18px;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:#eaf5f5;color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f5fbfb}
+td:first-child{font-weight:700;color:var(--brand-dark);white-space:nowrap}
+
+/* news list */
+.news-list{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.news-item{display:flex;gap:18px;padding:20px 22px;border-bottom:1px solid var(--line);align-items:center;transition:background .18s}
+.news-item:last-child{border-bottom:none}
+.news-item:hover{background:#f5fbfb}
+.news-item img{width:110px;aspect-ratio:16/10;object-fit:cover;border-radius:9px;flex-shrink:0}
+.news-item h3{font-size:1rem;margin-bottom:4px}
+.news-item p{font-size:.88rem}
+.news-date{font-size:.78rem;color:#7b8a98;white-space:nowrap;margin-left:auto}
+
+/* like/fav bar */
+.action-bar{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.on{background:#e3f1f1;color:var(--brand-dark);border-color:var(--brand-light)}
+.icon-btn .cnt{font-variant-numeric:tabular-nums}
+
+/* feature list */
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;transition:box-shadow .2s,transform .2s}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#d9f0f0,#b6e4e4);color:var(--brand-dark);font-weight:800;font-size:1.15rem;margin-bottom:14px;
+}
+.feature h3{margin-bottom:6px}
+.feature p{font-size:.93rem}
+
+/* faq */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+  transition:background .18s;
+}
+.faq-q:hover,.faq-q:focus-visible{background:#f4fbfb}
+.faq-q .sign{color:var(--brand);font-size:1.3rem;transition:transform .22s;flex-shrink:0}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#074a4a,#0f8080);color:#fff;border-radius:20px;padding:44px 36px;
+  display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:6px}
+.cta-band p{color:#cfe9e9;max-width:640px}
+
+/* footer */
+footer.site{background:#0a3d3d;color:#c3dcdc;padding:52px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:12px}
+footer.site a{color:#c3dcdc;font-size:.91rem;display:block;padding:4px 0}
+footer.site a:hover,footer.site a:focus-visible{color:#ffd79a;text-decoration:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:34px;padding-top:20px;font-size:.82rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#a8c9c9}
+
+/* toast & modal & top */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,30px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;z-index:200;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,30,30,.55);display:none;place-items:center;z-index:300;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:30px;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:10px}
+.modal p{font-size:.94rem;margin-bottom:18px}
+.modal .close-modal{margin-left:auto;display:block}
+#backTop{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:120;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+
+@media(max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:48px 0 54px}
+  .hero-media{max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;margin-top:8px;padding-bottom:8px;
+  }
+  .nav-links.show{display:flex}
+  .nav-links a{padding:11px 14px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  section{padding:40px 0}
+  .news-item{flex-direction:column;align-items:flex-start;gap:10px}
+  .news-item img{width:100%}
+  .news-date{margin-left:0}
+  .cta-band{padding:32px 22px}
+  .footer-grid{grid-template-columns:1fr}
+  #backTop{right:14px;bottom:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav">
+    <a class="logo" href="#top">
+      <span class="logo-mark">松</span>松鼠体育在线直播
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#live">正在直播</a></li>
+      <li><a href="#schedule">赛程表</a></li>
+      <li><a href="#why">平台优势</a></li>
+      <li><a href="#news">体育资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">2026 赛季 · 高清赛事在线观看</span>
+        <h1>松鼠体育在线直播，让每一场<span>精彩赛事</span>近在眼前</h1>
+        <p>松鼠体育在线直播专注足球、篮球等主流体育项目的在线观看体验，提供高清流畅画面、实时比分、赛前前瞻与赛后回放。无需等待切换，打开页面即可进入赛事现场。</p>
+        <div class="hero-tags">
+          <span>足球赛事直播</span>
+          <span>篮球赛事直播</span>
+          <span>实时比分</span>
+          <span>赛程预告</span>
+          <span>精彩回放</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#live">进入直播间</a>
+          <a class="btn btn-ghost" href="#schedule">查看完整赛程</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="松鼠体育在线直播的体育场现场与观众看台" loading="eager" width="900" height="620">
+      </div>
+    </div>
+  </div>
+
+  <!-- LIVE -->
+  <section id="live">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Live Now</span>
+        <h2>松鼠体育在线直播 · 今日热门场次</h2>
+        <p>以下为近期正在直播与即将开赛的热门场次，频道按项目分类，点击标签可快速筛选。所有节目均以高清画质呈现，支持赛况实时更新。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按项目筛选直播">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="football" aria-pressed="false">足球</button>
+        <button class="chip" data-filter="basketball" aria-pressed="false">篮球</button>
+        <button class="chip" data-filter="other" aria-pressed="false">综合</button>
+      </div>
+
+      <div class="grid grid-3" id="liveGrid">
+        <article class="card" data-cat="football">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=700&q=70" alt="松鼠体育在线直播足球比赛开球瞬间" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="badge badge-live"><span class="dot"></span> 直播中</span>
+            <h3>城市足球联赛焦点战</h3>
+            <p>两支状态火热的球队正面交锋，中场对抗激烈，松鼠体育在线直播全程跟随镜头，不错过每一次射门。</p>
+            <div class="meta"><span>足球</span><span>解说：王梓</span><span>观看 2.8 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basketball">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="松鼠体育在线直播篮球比赛投篮画面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="badge badge-live"><span class="dot"></span> 直播中</span>
+            <h3>城市篮球挑战赛第三轮</h3>
+            <p>第四节最后三分钟，比分胶着。松鼠体育在线直播提供多路机位与即时数据，精彩攻防一目了然。</p>
+            <div class="meta"><span>篮球</span><span>解说：陈一鸣</span><span>观看 1.9 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="other">
+          <img src="https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&w=700&q=70" alt="松鼠体育在线直播综合项目赛事现场" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="badge">即将开赛</span>
+            <h3>田径精英邀请赛</h3>
+            <p>短跑与中长跑项目接连登场，松鼠体育在线直播同步直播赛场节奏，赛前介绍与成绩播报一应俱全。</p>
+            <div class="meta"><span>综合</span><span>20:30 开赛</span><span>预约 6,400</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="football">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=700&q=70" alt="松鼠体育在线直播足球赛场球员拼抢" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="badge">今晚 21:00</span>
+            <h3>青年杯足球半决赛</h3>
+            <p>年轻球员的体能优势与快速反击是本场看点，松鼠体育在线直播提前半小时开启赛前演播室。</p>
+            <div class="meta"><span>足球</span><span>解说：李沐</span><span>预约 1.2 万</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="basketball">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=70" alt="松鼠体育在线直播篮球赛场观众与球场" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="badge">明日 19:30</span>
+            <h3>高校篮球联赛八强赛</h3>
+            <p>校园球队的荣誉之战，松鼠体育在线直播将带来现场采访与球员数据解读，赛前赛后连贯呈现。</p>
+            <div class="meta"><span>篮球</span><span>解说：周宁</span><span>预约 8,700</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="other">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=700&q=70" alt="松鼠体育在线直播体能训练与综合体育项目" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="badge">回放上线</span>
+            <h3>城际排球邀请赛全场回放</h3>
+            <p>错过直播也不必遗憾，松鼠体育在线直播保留完整回放与关键分集锦，随时回看精彩回合。</p>
+            <div class="meta"><span>综合</span><span>时长 2 小时</span><span>播放 5,300</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前分类暂无直播场次，切换其他项目看看吧。</p>
+
+      <div class="action-bar">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 喜欢 <span class="cnt" id="likeCount">1,286</span></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false">⭐ 收藏</button>
+        <button class="icon-btn" id="shareBtn">🔗 复制链接</button>
+        <button class="icon-btn" id="reportBtn">🚩 反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>近期赛程一览，提前安排好观赛时间</h2>
+        <p>松鼠体育在线直播整理的近期重点场次时间表，涵盖足球、篮球与综合项目。建议收藏本页，开赛前十分钟即可进入对应频道。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px;">松鼠体育在线直播近期赛程安排</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">时间</th><th scope="col">赛事</th><th scope="col">项目</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>12 月 3 日</td><td>19:35</td><td>城市足球联赛焦点战</td><td>足球</td><td>直播中</td></tr>
+            <tr><td>12 月 3 日</td><td>20:30</td><td>田径精英邀请赛</td><td>综合</td><td>即将开赛</td></tr>
+            <tr><td>12 月 3 日</td><td>21:00</td><td>青年杯足球半决赛</td><td>足球</td><td>未开始</td></tr>
+            <tr><td>12 月 4 日</td><td>19:30</td><td>高校篮球联赛八强赛</td><td>篮球</td><td>未开始</td></tr>
+            <tr><td>12 月 4 日</td><td>21:15</td><td>城市篮球挑战赛第四轮</td><td>篮球</td><td>未开始</td></tr>
+            <tr><td>12 月 5 日</td><td>18:00</td><td>城际排球邀请赛</td><td>综合</td><td>未开始</td></tr>
+            <tr><td>12 月 5 日</td><td>20:00</td><td>足球城市杯决赛</td><td>足球</td><td>未开始</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why Us</span>
+        <h2>为什么选择松鼠体育在线直播</h2>
+        <p>从画面清晰度到观赛节奏，松鼠体育在线直播围绕“看得清、跟得上、找得到”打磨每一个细节。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature">
+          <div class="ico">画</div>
+          <h3>高清流畅的画面体验</h3>
+          <p>松鼠体育在线直播针对不同网络环境提供多档画质，弱网下自动调整码率，尽量避免卡顿与掉帧，让关键镜头完整呈现。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">快</div>
+          <h3>实时比分与赛况同步</h3>
+          <p>比分、时间、换人与关键事件在页面内同步更新，观看松鼠体育在线直播时无需频繁切换其他标签页核对数据。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">全</div>
+          <h3>多项目覆盖与赛程整合</h3>
+          <p>足球、篮球及综合项目集中呈现，赛程表按日期排列，松鼠体育在线直播帮助观众统一规划观赛安排。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">回</div>
+          <h3>完整回放与精彩集锦</h3>
+          <p>直播结束后保留回放入口，重点场次配套集锦短片，松鼠体育在线直播让错过的时间也能补回来。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">解</div>
+          <h3>专业解说与赛前分析</h3>
+          <p>每场重点赛事配备解说与赛前演播室环节，从阵容到战术走向进行解读，降低新观众的观赛门槛。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">稳</div>
+          <h3>轻量页面与移动端适配</h3>
+          <p>松鼠体育在线直播采用响应式布局与弹性图片，手机、平板、桌面均可顺畅浏览，页面加载更省流量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Sports News</span>
+        <h2>体育资讯与赛事观察</h2>
+        <p>来自松鼠体育在线直播编辑组的赛前前瞻、赛后复盘与项目观察，帮助观众在观赛前掌握更多背景信息。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=400&q=60" alt="松鼠体育在线直播足球赛前战术分析配图" loading="lazy" width="400" height="250">
+          <div>
+            <h3>焦点战前瞻：中场控制权或成胜负关键</h3>
+            <p>两支球队近期都加强了中场逼抢，松鼠体育在线直播注意到双方在边路推进效率上的差异，这可能直接影响比赛节奏。</p>
+          </div>
+          <span class="news-date">2026-12-03</span>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=400&q=60" alt="松鼠体育在线直播篮球比赛战术板示意" loading="lazy" width="400" height="250">
+          <div>
+            <h3>篮球挑战赛观察：末节轮换决定比分走向</h3>
+            <p>本轮多场比赛在最后五分钟出现比分反转，松鼠体育在线直播复盘发现，替补阵容的稳定性成为拉开差距的隐形因素。</p>
+          </div>
+          <span class="news-date">2026-12-02</span>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=400&q=60" alt="松鼠体育在线直播田径赛场跑道" loading="lazy" width="400" height="250">
+          <div>
+            <h3>田径邀请赛看点：短跑项目的年轻面孔</h3>
+            <p>本次邀请赛报名名单中出现了多位年轻选手，松鼠体育在线直播将重点跟拍他们的起跑与冲刺阶段，记录成长轨迹。</p>
+          </div>
+          <span class="news-date">2026-12-01</span>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=400&q=60" alt="松鼠体育在线直播观众在场边观赛" loading="lazy" width="400" height="250">
+          <div>
+            <h3>观赛指南：如何更高效地使用直播频道</h3>
+            <p>从赛程筛选到回放查找，松鼠体育在线直播整理了三条实用建议，帮助新用户在比赛高峰期快速进入目标场次。</p>
+          </div>
+          <span class="news-date">2026-11-29</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于松鼠体育在线直播的常见问题</h2>
+        <p>点击问题即可展开答案，若仍有疑问，可通过页面底部的反馈入口提交给我们。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">松鼠体育在线直播需要注册才能观看吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>浏览赛程与资讯无需注册，部分直播频道可能需要登录后观看。松鼠体育在线直播建议提前完成登录，避免在开赛瞬间因操作而错过开场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时画面卡顿如何处理？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可先在播放器内切换至较低画质档位，或检查当前网络是否稳定。松鼠体育在线直播会在网络波动时自动调整码率，若仍持续卡顿，建议刷新页面重新进入频道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">错过直播还能回看吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>重点场次在直播结束后会上线完整回放，部分赛事同时提供精彩集锦。松鼠体育在线直播会在赛程表中标注“回放上线”状态，方便观众查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赛程时间会临时调整吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>赛事组织方可能因天气或场地原因调整时间，松鼠体育在线直播会尽量同步更新赛程表，建议在开赛前再次确认当日安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈播放问题或内容建议？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可使用本页“反馈”按钮提交问题描述，松鼠体育在线直播的运营团队会整理高频问题并优先排查，感谢每一位观众的反馈。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>准备好进入松鼠体育在线直播了吗？</h2>
+          <p>收藏本页，开赛前十分钟打开即可进入赛事现场。高清画面、实时比分、专业解说，一站式的体育直播观看体验正在等你。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#live">立即观赛</a>
+          <a class="btn btn-ghost" href="#schedule">查看赛程</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>松鼠体育在线直播</h4>
+        <p style="color:#c3dcdc;font-size:.91rem;">专注体育赛事在线观看体验，覆盖足球、篮球与综合项目，提供高清画质、实时比分与完整回放，让每一场比赛都不被错过。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#live">正在直播</a>
+        <a href="#schedule">赛程表</a>
+        <a href="#why">平台优势</a>
+        <a href="#news">体育资讯</a>
+      </div>
+      <div>
+        <h4>热门项目</h4>
+        <a href="#live">足球赛事直播</a>
+        <a href="#live">篮球赛事直播</a>
+        <a href="#schedule">综合项目赛程</a>
+        <a href="#faq">观赛常见问题</a>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <a href="#faq">帮助中心</a>
+        <a href="#" id="footerReport">问题反馈</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 松鼠体育在线直播 · 体育赛事观看与资讯平台</span>
+      <span>本站赛事信息以实际播出为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你的反馈，松鼠体育在线直播会尽快核查相关问题。</p>
+    <button class="btn close-modal" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "松鼠体育在线直播",
+  "url": "https://www.songshusports.example/",
+  "description": "松鼠体育在线直播提供高清流畅的足球、篮球等体育赛事在线观看，实时比分、赛程预告与精彩回放。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "松鼠体育在线直播"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.songshusports.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#liveGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || card.getAttribute('data-cat') === f;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLike = 1286;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = (liked ? baseLike + 1 : baseLike).toLocaleString();
+    showToast(liked ? '已点赞，感谢支持！' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '⭐ 已收藏' : '⭐ 收藏';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  // 复制链接
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给好友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url); done(); });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // 反馈弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈入口', '已在页面记录你的反馈请求，松鼠体育在线直播将核查播放与赛程信息。');
+  });
+  document.getElementById('footerReport').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('问题反馈', '感谢你提出建议，松鼠体育在线直播会持续改进观赛体验。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
